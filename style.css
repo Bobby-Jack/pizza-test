@@ -1,0 +1,12 @@
+#imagePizza{
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#imagePizza:active{
+    transform: scale(0.7);
+}
+
+#btnReset{
+    background-color: red;
+}
